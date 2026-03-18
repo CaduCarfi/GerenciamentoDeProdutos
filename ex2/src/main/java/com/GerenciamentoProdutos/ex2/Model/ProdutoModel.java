@@ -11,7 +11,9 @@ public class ProdutoModel {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
+    @Column(name = "nomeProduto")
     private String nome;
+    @Column(name = "precoProduto")
     private BigDecimal preco;
     private Integer estoque;
 
